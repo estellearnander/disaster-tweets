@@ -1,7 +1,27 @@
 """Reusable code for the Disaster Tweets assignment (IE AI-ML, Assignment 3).
 
-Modules are added one phase at a time and their public functions are
-exposed here so the notebook can write: from disaster_tweets import <function>
+The notebook imports from here: from disaster_tweets import <function>
 """
+
+from .data import (
+    TEST_COLUMNS,
+    TRAIN_COLUMNS,
+    TextDataset,
+    load_data,
+    load_train_test,
+    make_grouped_folds,
+    make_split,
+)
+from .text import (
+    OOV_INDEX,
+    PAD_INDEX,
+    build_input_texts,
+    build_vocab,
+    clean_text,
+    clean_text_light,
+    decode_keyword,
+    encode_tokens,
+    tokenize,
+)
 
 __version__ = "0.1.0"
