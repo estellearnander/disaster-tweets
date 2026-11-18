@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ie-ai-disaster-tweets"
+version = "0.1.0"
+description = "Disaster tweet classification: TF-IDF baseline, PyTorch sequence model and fine-tuned transformer (IE AI-ML Assignment 3)"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Estelle Arnander" }]
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "scikit-learn",
+    "torch",
+    "transformers",
+    "datasets",
+    "accelerate",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

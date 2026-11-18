@@ -1,0 +1,16 @@
+name: disaster-tweets
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - ipykernel
+  - jupyter
+  - scikit-learn
+  - pytorch
+  - pandas
+  - transformers
+  - matplotlib
+  - accelerate
+  - pytest
+  - datasets
+  - numpy

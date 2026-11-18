@@ -1,0 +1,28 @@
+# Kaggle data: download instructions in data/README.md, never commit or zip the CSVs
+data/*.csv
+
+# Model weights and training outputs (too big for the zip, A3 section 3)
+*.pt
+*.pth
+*.bin
+*.safetensors
+checkpoints/
+outputs/
+runs/
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments, IDE and system files
+.venv/
+venv/
+.idea/
+.DS_Store
+
+# Secrets
+.env
+kaggle.json
