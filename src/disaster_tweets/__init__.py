@@ -3,6 +3,7 @@
 The notebook imports from here: from disaster_tweets import <function>
 """
 
+from .baseline import cross_validate_baseline, make_baseline, tune_C
 from .data import (
     TEST_COLUMNS,
     TRAIN_COLUMNS,
@@ -12,6 +13,7 @@ from .data import (
     make_grouped_folds,
     make_split,
 )
+from .metrics import classification_scores
 from .text import (
     OOV_INDEX,
     PAD_INDEX,
