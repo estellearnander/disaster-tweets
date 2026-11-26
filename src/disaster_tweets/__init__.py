@@ -13,7 +13,9 @@ from .data import (
     make_grouped_folds,
     make_split,
 )
+from .embeddings import build_embedding_matrix, load_glove_vectors
 from .metrics import classification_scores
+from .models import GRUClassifier
 from .text import (
     OOV_INDEX,
     PAD_INDEX,
@@ -25,5 +27,7 @@ from .text import (
     encode_tokens,
     tokenize,
 )
+
+from .train import evaluate, fit, get_device, predict_proba, seed_all, train_one_epoch
 
 __version__ = "0.1.0"
