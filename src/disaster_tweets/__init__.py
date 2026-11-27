@@ -28,6 +28,15 @@ from .text import (
     tokenize,
 )
 
+from .transformer import (
+    MODEL_CHECKPOINTS,
+    compute_metrics,
+    fine_tune,
+    history_from_log,
+    load_tokenizer,
+    quiet_huggingface_logs,
+    token_lengths,
+)
 from .train import evaluate, fit, get_device, predict_proba, seed_all, train_one_epoch
 
 __version__ = "0.1.0"

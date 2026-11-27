@@ -14,3 +14,4 @@ dependencies:
   - pytest
   - datasets
   - numpy
+  - emoji

@@ -45,12 +45,15 @@ def clean_text(text: str) -> str:
 def clean_text_light(text: str) -> str:
     """Light cleaning for the transformer, whose own subword tokenizer handles the rest.
 
+    Links and mentions become HTTPURL and @USER, the tokens BERTweet was pretrained with
+    (BERTweet model card, vinai/bertweet-base); for RoBERTa they are ordinary tokens.
+
     Example: "Fire @NYPD near #Brooklyn http://t.co/x &amp; more"
-          -> "Fire @user near #Brooklyn url & more"
+          -> "Fire @USER near #Brooklyn HTTPURL & more"
     """
     text = html.unescape(text)
-    text = URL_PATTERN.sub("url", text)
-    text = MENTION_PATTERN.sub("@user", text)
+    text = URL_PATTERN.sub("HTTPURL", text)
+    text = MENTION_PATTERN.sub("@USER", text)
     text = WHITESPACE_PATTERN.sub(" ", text).strip()
     return text
 

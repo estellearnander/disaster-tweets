@@ -16,7 +16,7 @@ def test_clean_text_replaces_urls_mentions_html_and_hashtags():
 
 def test_clean_text_light_keeps_case_and_symbols():
     raw = "Fire @NYPD near #Brooklyn http://t.co/abc123 &amp; more!!"
-    assert clean_text_light(raw) == "Fire @user near #Brooklyn url & more!!"
+    assert clean_text_light(raw) == "Fire @USER near #Brooklyn HTTPURL & more!!"
 
 
 def test_decode_keyword():
